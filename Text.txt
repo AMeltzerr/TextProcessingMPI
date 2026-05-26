@@ -1,0 +1,9 @@
+Ana are mere.
+Ana are pere.
+Merele sunt bune.
+Ana iubeste mere.
+
+Programarea paralela este interesanta.
+MPI foloseste procese.
+Threads folosesc memorie comuna.
+Procesarea de text este utila.
